@@ -14,7 +14,7 @@ A simple PHP + MySQL web app for managing entries with a live-updating table and
 - `config.php` — database connection settings (not committed with real credentials)
 
 ## Setup
-1. Create a MySQL table named `myDB` with columns: `id` (INT, AUTO_INCREMENT, Primary Key), `name` (VARCHAR), `age` (INT), `status` (TINYINT, default 0)
+1. Create a MySQL table named `myDB` (or any name, really) with columns: `id` (INT, AUTO_INCREMENT, Primary Key), `name` (VARCHAR), `age` (INT), `status` (TINYINT, default 0)
 2. Fill in your DB credentials in `config.php`
 3. Upload all three files to the same folder on your web host (e.g. `htdocs`)
 4. Open `PHPsite.html` through your live domain
