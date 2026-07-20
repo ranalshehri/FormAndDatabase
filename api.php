@@ -6,7 +6,7 @@ $action = $_GET['action'] ?? '';
 
 // LIST all records
 if ($action === 'list') {
-    $sql = "SELECT id, name, age, status FROM EST ORDER BY id DESC";
+    $sql = "SELECT id, name, age, status FROM myDB ORDER BY id DESC";
     $result = $conn->query($sql);
 
     $rows = [];
@@ -28,7 +28,7 @@ if ($action === 'add') {
     }
 
     // id is left out - auto-increment handles it
-    $stmt = $conn->prepare("INSERT INTO EST (name, age, status) VALUES (?, ?, 0)");
+    $stmt = $conn->prepare("INSERT INTO myDB (name, age, status) VALUES (?, ?, 0)");
     $stmt->bind_param("si", $name, $age);
 
     if ($stmt->execute()) {
@@ -49,7 +49,7 @@ if ($action === 'toggle') {
         exit;
     }
 
-    $stmt = $conn->prepare("UPDATE EST SET status = 1 - status WHERE id = ?");
+    $stmt = $conn->prepare("UPDATE myDB SET status = 1 - status WHERE id = ?");
     $stmt->bind_param("i", $id);
 
     if ($stmt->execute()) {
