@@ -1,8 +1,7 @@
 <?php
-// ---- DB CONFIG (connection only - no queries here!) ----
 $servername = "sql203.infinityfree.com";
 $username   = "if0_42449023";
-$password   = "BRUV09wth";
+$password   = "password"; <-- // whatever pass you choose! I'm hiding mine though.
 $dbname     = "if0_42449023_mydb";
 
 $conn = new mysqli($servername, $username, $password, $dbname);
