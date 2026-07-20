@@ -4,7 +4,7 @@ require 'config.php';
 
 $action = $_GET['action'] ?? '';
 
-// ---- LIST all records ----
+// LIST all records
 if ($action === 'list') {
     $sql = "SELECT id, name, age, status FROM EST ORDER BY id DESC";
     $result = $conn->query($sql);
@@ -17,7 +17,7 @@ if ($action === 'list') {
     exit;
 }
 
-// ---- ADD a new record ----
+// ADD a new record 
 if ($action === 'add') {
     $name = trim($_GET['name'] ?? '');
     $age  = trim($_GET['age'] ?? '');
@@ -40,7 +40,7 @@ if ($action === 'add') {
     exit;
 }
 
-// ---- TOGGLE status (0 -> 1 or 1 -> 0) ----
+// TOGGLE status (0 to 1 or 1 to 0) 
 if ($action === 'toggle') {
     $id = $_GET['id'] ?? '';
 
